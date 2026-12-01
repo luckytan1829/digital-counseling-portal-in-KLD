@@ -21,11 +21,11 @@ if ($isLocal) {
     // ── InfinityFree production (kld-gcscau.great-site.net) ──────────────
     return [
         'driver' => 'mysql',
-        'host' => 'sql312.infinityfree.com',
+        'host' => 'YOUR_DB_HOST',
         'port' => 3306,
-        'database' => 'if0_43051002_digital_guidance',
-        'username' => 'if0_43051002',
-        'password' => '6sIzjlgD5UDaeI',
+        'database' => 'YOUR_DB_NAME',
+        'username' => 'YOUR_DB_USER',
+        'password' => 'YOUR_DB_PASSWORD',
         'charset' => 'utf8mb4',
     ];
 }
