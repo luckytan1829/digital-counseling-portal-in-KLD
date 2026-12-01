@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+  Options -Indexes
+  RewriteEngine On
+
+  # Skip real files and directories (assets, etc.)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Route everything to public/
+  RewriteRule ^$ public/ [L]
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Fallback if mod_rewrite is not available (show an error instead of blank)
+<IfModule !mod_rewrite.c>
+  ErrorDocument 404 /public/index.php
+</IfModule>
